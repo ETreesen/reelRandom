@@ -1,0 +1,6 @@
+[submodule "public"]
+	path = public
+	url = git@github.com:ETreesen/reelRandom-public.git
+[submodule "private"]
+	path = private
+	url = git@github.com:ETreesen/reelRandom-private.git
